@@ -1,0 +1,42 @@
+# Complexes safe to TEST deeprank-ab: none seen by the model in training or
+# validation (splits in deeprank-ab/data/3_splits).
+# 35 complexes = 7 test-split targets + 3 test-split templates + 25 absent from all splits.
+#
+# --- deeprank-ab test-split targets (7) ---
+7daaH0-L0
+7e72A0-B0
+7msqD0-E0
+7phuB0-C0
+7q0iH0-L0
+7s0bA0-B0
+7si0I0-J0
+# --- deeprank-ab test-split templates, test-side only (3) ---
+7ps0H0-L0
+7shuE0-F0
+7shzK0-L0
+# --- absent from all deeprank-ab splits (25) ---
+7bbjH0-L0
+7dk2A0-B0
+7k7hH0-L0
+7k9jH0-L0
+7l0lH0-L0
+7l7dH0-L0
+7lf7A0-B0
+7lfaB0-D0
+7lfbH0-L0
+7lr3H0-L0
+7lr4H0-L0
+7mrzX0-Y0
+7mziH0-L0
+7pi7B0-C0
+7ps1A0-B0
+7q0gA0-B0
+7q0gH0-L0
+7qnyA0-B0
+7r89C0-D0
+7rk1C0-C1
+7rk2C0-C1
+7s13H0-L0
+7semB0-C0
+7soeB0-L0
+7vmuA0-A1

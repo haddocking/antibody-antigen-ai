@@ -49,6 +49,28 @@ Because the epitope is unknown, 10000 rigid-body models are generated and
 clustered (FCC), the top 10 of each cluster are refined, and the top 4 of each
 cluster are kept.
 
+## deeprank-ab clean test subset
+
+Each scenario also has a `*-deeprank-test.yaml` variant that runs only the
+**35 complexes that can be used to test [deeprank-ab](https://github.com/DeepRank)**
+without data leakage, i.e. none of them was seen by the model during training or
+validation. The complexes are listed in
+[`deeprank-ab-test-complexes.txt`](deeprank-ab-test-complexes.txt): the 7 targets
+and 3 templates of the deeprank-ab test split, plus the 25 complexes of this
+benchmark that are absent from all three splits. The 40 training complexes
+(29 targets + 11 templates) and the 7 validation targets are excluded.
+
+| Scenario (subset) | File |
+| --- | --- |
+| `unbound_true-interface5A-deeprank-test` | [`unbound_true-interface5A-deeprank-test.yaml`](unbound_true-interface5A-deeprank-test.yaml) |
+| `unbound_loose-interface10A-deeprank-test` | [`unbound_loose-interface10A-deeprank-test.yaml`](unbound_loose-interface10A-deeprank-test.yaml) |
+| `unbound_surface-deeprank-test` | [`unbound_surface-deeprank-test.yaml`](unbound_surface-deeprank-test.yaml) |
+
+The workflows are identical to the full scenarios; they only point `input_list`
+at `antibody-antigen-input-deeprank-test.txt` (the subset of
+`antibody-antigen-input.txt` restricted to the listed complexes) and use their
+own `work_dir`.
+
 ## Running
 
 The scenarios are run through the benchmarking suite, which stages this dataset
