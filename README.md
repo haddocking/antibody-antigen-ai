@@ -6,7 +6,7 @@ antibody models. Derived from the benchmark of
 and set up to run with
 [haddock-runner](https://github.com/haddocking/haddock-runner) through the
 [benchmarking](https://github.com/haddocking/benchmarking) suite
-(`docking_benchmarks/antibody_antigen/`). It holds 82 complexes (see below).
+(`docking_benchmarks/antibody_antigen_ai/`). It holds 82 complexes (see below).
 
 ## Layout
 

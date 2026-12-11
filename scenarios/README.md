@@ -3,7 +3,7 @@
 HADDOCK3 docking scenarios for this benchmark, as [haddock-runner](https://github.com/haddocking/haddock-runner)
 input files. They are the reference copies of the scenarios in the
 [benchmarking](https://github.com/haddocking/benchmarking) suite
-(`docking_benchmarks/antibody_antigen/`), which is where they are meant to be run
+(`docking_benchmarks/antibody_antigen_ai/`), which is where they are meant to be run
 (see [Running](#running)).
 
 All scenarios use the same inputs and protocol and differ only in the ambiguous
@@ -80,7 +80,7 @@ and dispatches the jobs:
 git clone https://github.com/haddocking/benchmarking.git
 cd benchmarking
 bash setup.sh                                          # installs HADDOCK3 + haddock-runner, stages datasets
-./run.sh docking_benchmarks/antibody_antigen/unbound_loose-interface10A.yaml
+./run.sh docking_benchmarks/antibody_antigen_ai/unbound_loose-interface10A.yaml
 ```
 
 To run a copy here instead, point `input_list` at an `antibody-antigen-input.txt`
