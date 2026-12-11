@@ -1,0 +1,58 @@
+general:
+  input_list: antibody-antigen-input.txt
+  work_dir: benchmark_output/uu-loose-interface10A
+
+  execution: slurm
+  partition: short
+  gen_archive: true
+  ncores: 40
+  max_concurrent: 10
+
+  # antibody: ensemble of AI models (ABlooper, ABodyBuilder2, AF2, IgFold), chain A
+  # antigen: unbound structure, chain B
+  mol_suffixes:
+    - _r_u
+    - _l_u
+
+scenarios:
+  - name: uu-loose-interface10A
+    workflow:
+      topoaa:
+
+      rigidbody:
+        tolerance: 5
+        ambig_fname: _ambig10.tbl
+        unambig_fname: _unambig.tbl
+
+      caprieval.1:
+        reference_fname: _ref.pdb
+
+      seletop:
+        select: 200
+
+      caprieval.2:
+        reference_fname: _ref.pdb
+
+      flexref:
+        tolerance: 25
+        ambig_fname: _ambig10.tbl
+        unambig_fname: _unambig.tbl
+
+      caprieval.3:
+        reference_fname: _ref.pdb
+
+      emref:
+        tolerance: 5
+        ambig_fname: _ambig10.tbl
+        unambig_fname: _unambig.tbl
+
+      caprieval.4:
+        reference_fname: _ref.pdb
+
+      clustfcc:
+
+      seletopclusts:
+        top_models: 4
+
+      caprieval.5:
+        reference_fname: _ref.pdb

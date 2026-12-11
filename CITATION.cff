@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite the article below."
+title: antibody-antigen-ai
+abstract: >-
+  HADDOCK-ready antibody-antigen docking benchmark built from AI-generated
+  antibody model ensembles, derived from the ai-antibodies benchmark.
+license: Apache-2.0
+repository-code: "https://github.com/haddocking/antibody-antigen-ai"
+authors:
+  - given-names: Marco
+    family-names: Giulini
+  - given-names: Alexandre M. J. J.
+    family-names: Bonvin
+    affiliation: Utrecht University
+    orcid: "https://orcid.org/0000-0001-7369-1322"
+preferred-citation:
+  type: article
+  title: >-
+    Towards the accurate modelling of antibody-antigen complexes from sequence
+    using machine learning and information-driven docking
+  authors:
+    - given-names: Marco
+      family-names: Giulini
+    - given-names: Constantin
+      family-names: Schneider
+    - given-names: Daniel
+      family-names: Cutting
+    - given-names: Nikita
+      family-names: Desai
+    - given-names: Charlotte M.
+      family-names: Deane
+    - given-names: Alexandre M. J. J.
+      family-names: Bonvin
+      affiliation: Utrecht University
+      orcid: "https://orcid.org/0000-0001-7369-1322"
+  journal: Bioinformatics
+  volume: 40
+  issue: 10
+  year: 2024
+  notes: "Article btae583"
+  doi: 10.1093/bioinformatics/btae583

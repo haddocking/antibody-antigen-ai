@@ -1,0 +1,2838 @@
+assign (resi 31 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 33 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 50 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 52 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 54 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 55 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 57 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 101 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 102 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 103 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 104 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 105 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 106 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 107 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 108 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 154 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 155 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 156 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 159 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 218 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 221 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+
+assign (resi 223 and segid A)
+(
+       (resi 1 and segid B and (name CA or name CB))
+        or
+       (resi 2 and segid B and (name CA or name CB))
+        or
+       (resi 3 and segid B and (name CA or name CB))
+        or
+       (resi 4 and segid B and (name CA or name CB))
+        or
+       (resi 5 and segid B and (name CA or name CB))
+        or
+       (resi 6 and segid B and (name CA or name CB))
+        or
+       (resi 7 and segid B and (name CA or name CB))
+        or
+       (resi 8 and segid B and (name CA or name CB))
+        or
+       (resi 9 and segid B and (name CA or name CB))
+        or
+       (resi 10 and segid B and (name CA or name CB))
+        or
+       (resi 11 and segid B and (name CA or name CB))
+        or
+       (resi 12 and segid B and (name CA or name CB))
+        or
+       (resi 13 and segid B and (name CA or name CB))
+        or
+       (resi 15 and segid B and (name CA or name CB))
+        or
+       (resi 17 and segid B and (name CA or name CB))
+        or
+       (resi 18 and segid B and (name CA or name CB))
+        or
+       (resi 19 and segid B and (name CA or name CB))
+        or
+       (resi 20 and segid B and (name CA or name CB))
+        or
+       (resi 22 and segid B and (name CA or name CB))
+        or
+       (resi 24 and segid B and (name CA or name CB))
+        or
+       (resi 25 and segid B and (name CA or name CB))
+        or
+       (resi 28 and segid B and (name CA or name CB))
+        or
+       (resi 29 and segid B and (name CA or name CB))
+        or
+       (resi 31 and segid B and (name CA or name CB))
+        or
+       (resi 32 and segid B and (name CA or name CB))
+        or
+       (resi 34 and segid B and (name CA or name CB))
+        or
+       (resi 36 and segid B and (name CA or name CB))
+        or
+       (resi 37 and segid B and (name CA or name CB))
+        or
+       (resi 38 and segid B and (name CA or name CB))
+        or
+       (resi 39 and segid B and (name CA or name CB))
+        or
+       (resi 41 and segid B and (name CA or name CB))
+        or
+       (resi 43 and segid B and (name CA or name CB))
+        or
+       (resi 46 and segid B and (name CA or name CB))
+        or
+       (resi 48 and segid B and (name CA or name CB))
+        or
+       (resi 50 and segid B and (name CA or name CB))
+        or
+       (resi 51 and segid B and (name CA or name CB))
+        or
+       (resi 52 and segid B and (name CA or name CB))
+        or
+       (resi 53 and segid B and (name CA or name CB))
+        or
+       (resi 55 and segid B and (name CA or name CB))
+        or
+       (resi 57 and segid B and (name CA or name CB))
+        or
+       (resi 60 and segid B and (name CA or name CB))
+        or
+       (resi 61 and segid B and (name CA or name CB))
+        or
+       (resi 62 and segid B and (name CA or name CB))
+        or
+       (resi 63 and segid B and (name CA or name CB))
+        or
+       (resi 64 and segid B and (name CA or name CB))
+        or
+       (resi 65 and segid B and (name CA or name CB))
+        or
+       (resi 67 and segid B and (name CA or name CB))
+        or
+       (resi 73 and segid B and (name CA or name CB))
+        or
+       (resi 74 and segid B and (name CA or name CB))
+        or
+       (resi 75 and segid B and (name CA or name CB))
+        or
+       (resi 76 and segid B and (name CA or name CB))
+        or
+       (resi 77 and segid B and (name CA or name CB))
+        or
+       (resi 78 and segid B and (name CA or name CB))
+        or
+       (resi 79 and segid B and (name CA or name CB))
+        or
+       (resi 80 and segid B and (name CA or name CB))
+        or
+       (resi 81 and segid B and (name CA or name CB))
+        or
+       (resi 83 and segid B and (name CA or name CB))
+        or
+       (resi 85 and segid B and (name CA or name CB))
+        or
+       (resi 88 and segid B and (name CA or name CB))
+        or
+       (resi 89 and segid B and (name CA or name CB))
+        or
+       (resi 91 and segid B and (name CA or name CB))
+        or
+       (resi 93 and segid B and (name CA or name CB))
+        or
+       (resi 94 and segid B and (name CA or name CB))
+) 2.0 2.0 0.0
+

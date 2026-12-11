@@ -1,0 +1,11 @@
+# editor / OS
+*~
+.DS_Store
+__pycache__/
+*.pyc
+
+# local benchmark runs / tooling
+benchmark_output/
+antibody-antigen-input.txt
+*.log
+.venv/

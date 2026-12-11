@@ -1,0 +1,4 @@
+assign (segid A and resi 110 and name CA) (segid A and resi 128 and name CA) 28.872 0.0 0.0
+assign (segid A and resi 97 and name CA) (segid A and resi 200 and name CA) 20.037 0.0 0.0
+assign (segid B and resi 55 and name CA) (segid B and resi 67 and name CA) 31.648 0.0 0.0
+assign (segid B and resi 49 and name CA) (segid B and resi 139 and name CA) 51.441 0.0 0.0
